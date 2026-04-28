@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import pandas; import openpyxl; print\\('OK pandas', pandas.__version__, 'openpyxl', openpyxl.__version__\\)\")",
+      "PowerShell(python3 -c \"import pandas; import openpyxl; print\\('OK pandas', pandas.__version__, 'openpyxl', openpyxl.__version__\\)\" 2>&1)",
+      "PowerShell(python3 -m pip show pandas openpyxl 2>&1)",
+      "Bash(node analyze_funnel.js \"C:\\\\Users\\\\User\\\\Downloads\\\\amocrm_export_leads_2026-04-22 \\(1\\).csv\")"
+    ]
+  }
+}
